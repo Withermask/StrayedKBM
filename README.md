@@ -1,6 +1,8 @@
 # StrayedKBM
 
-**THIS HAS BEEN TRIGGERING THE F OUT OF WINDOWS DEFENDER, THIS IS NOT A VIRUS IT WAS MADE WITH AI.
+**THIS HAS BEEN TRIGGERING THE F OUT OF WINDOWS DEFENDER, THIS IS NOT A VIRUS IT WAS MADE WITH AI.**
+
+This is extremely buggy and does not work well, but it brings people together and is a fun janky time
 
 Play [Strayed](https://store.steampowered.com/app/2359470) with a mouse and keyboard, without a VR headset.
 
