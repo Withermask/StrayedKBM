@@ -1,5 +1,7 @@
 # StrayedKBM
 
+**THIS HAS BEEN TRIGGERING THE F OUT OF WINDOWS DEFENDER, THIS IS NOT A VIRUS IT WAS MADE WITH AI.
+
 Play [Strayed](https://store.steampowered.com/app/2359470) with a mouse and keyboard, without a VR headset.
 
 StrayedKBM gives SteamVR a pretend headset and two pretend controllers, and moves them with your mouse
