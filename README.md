@@ -84,3 +84,13 @@ To remove it, close SteamVR and choose **Uninstall StrayedKBM** from the Start m
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Valve's OpenVR header has its own licence, see [THIRD-PARTY.txt](THIRD-PARTY.txt).
+
+
+
+<img width="1919" height="1079" alt="{FF5AA5E7-924E-4C99-B80A-5BF041A4E781}" src="https://github.com/user-attachments/assets/38ff37ac-7025-4e2a-b2c7-2599fb4075f8" />
+<img width="1920" height="1080" alt="{FA906206-94CE-4BC6-829F-13F42576D191}" src="https://github.com/user-attachments/assets/df3f0863-df3a-4d0f-9793-66ade767bf61" />
+
+
+
+
+
