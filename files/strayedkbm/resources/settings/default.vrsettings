@@ -1,0 +1,6 @@
+{
+	"driver_strayedkbm": {
+		"enable": true,
+		"loadPriority": 1000
+	}
+}
